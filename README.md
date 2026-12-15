@@ -49,8 +49,5 @@ electrical-load-forecasting/
 5. Training a Linear Regression model.
 6. Model evaluation and load prediction.
 
-## Project Status
-Currently in the initial development and planning phase.
-
 ## Expected Outcome
 A software-based machine learning system capable of forecasting electrical load using historical electrical consumption data.
